@@ -5,15 +5,8 @@
   "projectTitle": "validator-ec",
   "description": "Zero-dependency TypeScript validator for Ecuadorian cédulas, RUCs (persona natural, sociedad privada, sociedad pública), and postal codes using official SRI rules.",
   "branch": "main",
-  "excludeFolders": [
-    "test",
-    "tests",
-    "scripts"
-  ],
-  "excludeFiles": [
-    "LICENSE",
-    "pnpm-lock.yaml"
-  ],
+  "excludeFolders": ["test", "tests", "scripts"],
+  "excludeFiles": ["LICENSE", "pnpm-lock.yaml"],
   "rules": [
     "Validate 10-digit Ecuadorian cédulas and 13-digit RUCs before calling SRI or Fiscalbase issuing endpoints.",
     "Use specific helpers for persona natural, sociedad privada, and sociedad pública RUC check-digit algorithms rather than generic length checks.",
